@@ -1202,8 +1202,10 @@ tribble(
 #| output: asis
 tribble(
   ~title, ~desc, ~location, ~begin, ~end,
+  "Assistant Coach", "Girls 7th & 8th grade basketball", "Northampton Suburban Basketball", 2026, 2027,
   "Assistant Coach", "Girls 5th & 6th grade basketball", "Northampton Suburban Basketball", 2025, 2026,
-  "Head Coach", "12U Girls softball", "Northampton Baseball & Softball League", 2026, 2026,
+  "Board Member", NA, "Northampton Baseball & Softball League", 2026, 2027,
+  "Head Coach", "12U Girls softball (won MA District 2 championship)", "Northampton Baseball & Softball League", 2026, 2026,
   "Head Coach", "8U Girls softball", "Northampton Baseball & Softball League", 2025, 2025,
   "Head Coach", "Girls 5th & 6th grade Quabbin basketball", "Northampton Recreation Department", 2024, 2025,
   "Head Coach", "Girls Skills & Drills basketball", "Northampton Recreation Department", 2021, 2023,
