@@ -709,6 +709,7 @@ tribble(
 #| output: asis
 tribble(
   ~role, ~description, ~unit, ~begin, ~end,
+  "Member", "AI Strategic Plan Priority 2 Committee", "", 2027, 2027,
   "Non-PhD Rep (candidate, not elected)", "", "Caucus of Academic Representatives", 2025, 2028,
   "Chair", "Waller Education Awards Committee", "Section on Statistics and Data Science Education", 2027, 2027,
   "Member", "Waller Education Awards Committee", "Section on Statistics and Data Science Education", 2025, 2027,
